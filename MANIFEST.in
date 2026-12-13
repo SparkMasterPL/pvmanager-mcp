@@ -1,0 +1,5 @@
+include SECURITY.md CHANGELOG.md CONTRIBUTING.md
+include examples/make_demo.py
+include tests/test_*.py
+exclude *.sav
+global-exclude *.sav *.pyc

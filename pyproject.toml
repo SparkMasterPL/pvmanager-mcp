@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pvmanager-mcp"
+version = "0.1.0rc1"
+description = "Read-only MCP server for PV Manager export checks and Windows UI snapshots"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["mcp==2.3.0"]
+license = "MIT"
+license-files = ["LICENSE"]
+keywords = ["mcp", "photovoltaics", "pvmanager", "solar", "checksum"]
+
+[project.scripts]
+pvmanager-mcp = "pvmanager_mcp.server:main"
+
+[tool.setuptools.package-data]
+pvmanager_mcp = ["inventory.ps1"]
